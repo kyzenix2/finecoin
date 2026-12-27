@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>THIS IS FINE | $FINE on Ethereum</title>
   <meta name="description" content="THIS IS FINE ($FINE). The market's on fire. This is fine. The calmest dog on Ethereum, still sipping while everything burns." />
-  <meta name="theme-color" content="#f3eee4" />
+  <meta name="theme-color" content="#09090b" />
   <meta property="og:type" content="website" />
   <meta property="og:title" content="THIS IS FINE | $FINE on Ethereum" />
   <meta property="og:description" content="The market's on fire. This is fine. $FINE on Ethereum." />
@@ -16,16 +16,16 @@
   <meta name="twitter:image" content="assets/og.png" />
   <link rel="icon" href="assets/favicon.png" type="image/png" />
   <link rel="apple-touch-icon" href="assets/favicon.png" />
-  <link rel="preload" href="assets/fonts/syne.woff2" as="font" type="font/woff2" crossorigin />
-  <link rel="preload" href="assets/fonts/instrument-sans.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="assets/fonts/unbounded.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="assets/fonts/geist.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="preload" href="assets/img/scene-room.webp" as="image" />
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
   <header class="nav" id="nav">
-    <div class="wrap nav-in">
+    <div class="nav-shell">
       <a class="brand" href="#top" aria-label="THIS IS FINE home">
-        <img src="assets/img/mascot.webp" alt="" width="40" height="40" />
+        <img src="assets/img/mascot.webp" alt="" width="36" height="36" />
         <span>THIS IS FINE</span>
       </a>
       <nav class="nav-links" aria-label="Main">
@@ -43,7 +43,7 @@
             <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M21.94 4.3 18.9 19.1c-.23 1.02-.84 1.27-1.7.79l-4.7-3.46-2.27 2.18c-.25.25-.46.46-.94.46l.34-4.78 8.7-7.86c.38-.34-.08-.53-.59-.19L6.99 12.9l-4.63-1.45c-1.01-.31-1.03-1.01.21-1.49l18.1-6.98c.84-.31 1.57.19 1.27 1.32z"/></svg>
           </a>
         </div>
-        <a class="btn btn-ink btn-sm" data-buy href="#buy">Buy $FINE</a>
+        <a class="btn btn-amber btn-sm" data-buy href="#buy">Buy $FINE</a>
         <button class="burger" id="burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu">
           <span></span><span></span>
         </button>
@@ -54,102 +54,100 @@
       <a href="#stats">Stats</a>
       <a href="#buy">How to buy</a>
       <a href="#gallery">Gallery</a>
-      <a class="btn btn-ink" data-buy href="#buy">Buy $FINE</a>
+      <a class="btn btn-amber" data-buy href="#buy">Buy $FINE</a>
     </div>
   </header>
 
   <main id="top">
     <section class="hero">
-      <div class="wrap hero-grid">
-        <div class="hero-copy">
-          <p class="eyebrow"><span>$FINE</span><span>Ethereum</span><span>ERC-20</span></p>
-          <h1>
-            <span class="nowrap">The market's</span>
-            <span>on fire.</span>
-            <em>This is fine.</em>
-          </h1>
-          <p class="lede">$FINE is the emotional support dog of Ethereum. Charts melt, timelines scream, the room is literally burning, and he's still sipping. Join the calmest community on-chain.</p>
-          <div class="hero-actions">
-            <a class="btn btn-flame btn-lg" data-buy href="#buy">
-              <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M7 17 17 7M9 7h8v8"/></svg>
-              Buy on Uniswap
-            </a>
-            <a class="btn btn-line btn-lg" data-chart href="#stats">
-              <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M4 19V5M4 19h16M8 15l3-4 3 2 5-6"/></svg>
-              Live chart
-            </a>
-          </div>
-          <div class="ca-card">
-            <span class="ca-label">CA</span>
-            <code id="ca-val" class="placeholder">Contract Address Coming Soon</code>
-            <button class="copy" type="button" aria-label="Copy contract address">
-              <svg class="i-copy" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M9 9h10v11H9zM5 15V4h10"/></svg>
-              <svg class="i-ok" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" d="m5 12.5 4.5 4.5L19 7.5"/></svg>
-              <span>Copy</span>
-            </button>
-          </div>
-          <p class="tba">TBA. Launching on Ethereum</p>
+      <div class="wrap">
+        <div class="hero-head">
+          <p class="status"><span class="pulse"></span><span>$FINE</span><span>Ethereum</span><span>ERC-20</span></p>
+          <h1>THIS IS <span>FINE</span></h1>
+          <p class="tagline">The market's on fire. <strong>This is fine.</strong></p>
         </div>
 
-        <figure class="hero-art">
-          <img src="assets/img/scene-room.webp" alt="FINE the dog in a hat, sitting calmly in a burning room" width="1400" height="467" />
-          <figcaption>
-            <span>Still sipping</span>
-            <span>Nothing to see here</span>
-          </figcaption>
-        </figure>
+        <div class="hero-stage">
+          <figure class="stage-art">
+            <img src="assets/img/scene-room.webp" alt="FINE the dog in a hat, sitting calmly in a burning room" width="1400" height="467" />
+            <figcaption>
+              <span>Still sipping</span>
+              <span>Nothing to see here</span>
+            </figcaption>
+          </figure>
+          <aside class="hero-panel">
+            <p class="lede">$FINE is the emotional support dog of Ethereum. Charts melt, timelines scream, the room is literally burning, and he's still sipping. Join the calmest community on-chain.</p>
+            <div class="hero-actions">
+              <a class="btn btn-amber" data-buy href="#buy">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M7 17 17 7M9 7h8v8"/></svg>
+                Buy on Uniswap
+              </a>
+              <a class="btn btn-ghost" data-chart href="#stats">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M4 19V5M4 19h16M8 15l3-4 3 2 5-6"/></svg>
+                Live chart
+              </a>
+            </div>
+            <div class="ca-card">
+              <span class="ca-label">CA</span>
+              <code id="ca-val" class="placeholder">Contract Address Coming Soon</code>
+              <button class="copy" type="button" aria-label="Copy contract address">
+                <svg class="i-copy" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M9 9h10v11H9zM5 15V4h10"/></svg>
+                <svg class="i-ok" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" d="m5 12.5 4.5 4.5L19 7.5"/></svg>
+                <span>Copy</span>
+              </button>
+            </div>
+            <p class="tba">TBA. Launching on Ethereum</p>
+          </aside>
+        </div>
       </div>
     </section>
-
-    <div class="ticker" aria-hidden="true">
-      <div class="ticker-track">
-        <span>This is fine</span><span>$FINE</span><span>Stay calm</span><span>Sip the dip</span><span>Ethereum</span><span>Nothing to see here</span>
-        <span>This is fine</span><span>$FINE</span><span>Stay calm</span><span>Sip the dip</span><span>Ethereum</span><span>Nothing to see here</span>
-      </div>
-    </div>
 
     <section class="section" id="about">
-      <div class="wrap about-layout">
-        <div class="about-visual reveal">
-          <img class="about-main" src="assets/img/fine-hero.webp" alt="FINE sitting in a burning living room, saying this is $FINE" width="1000" height="1000" loading="lazy" />
-          <img class="about-side" src="assets/img/cafe.webp" alt="FINE sipping coffee with half-lidded eyes" width="900" height="900" loading="lazy" />
-        </div>
-        <div class="about-copy reveal">
-          <p class="kicker">01 / The dog</p>
+      <div class="wrap">
+        <div class="section-head reveal">
+          <p class="kicker">About</p>
           <h2>Born in the blaze.</h2>
-          <p class="about-lead">While everyone else refreshes the chart, FINE sits down, pours a coffee, and holds. He is not coping. He is not coping. He is thriving. Probably.</p>
-          <ul class="traits">
-            <li>
-              <img src="assets/img/charts.webp" alt="FINE watching red charts on fire" width="1000" height="1000" loading="lazy" />
-              <div>
-                <h3>Unbothered protocol</h3>
-                <p>Volatility is just interior decorating. If the living room is on fire, that's ambiance. $FINE doesn't flinch, he drinks.</p>
-              </div>
-            </li>
-            <li>
-              <img src="assets/img/portrait.webp" alt="FINE the dog in a hat" width="512" height="512" loading="lazy" />
-              <div>
-                <h3>Ethereum native</h3>
-                <p>An ERC-20 on Ethereum mainnet. Just a dog, a fire, and a contract. Trade $FINE on Uniswap.</p>
-              </div>
-            </li>
-            <li>
-              <img src="assets/img/pack.webp" alt="A pack of FINE dogs together" width="1000" height="1000" loading="lazy" />
-              <div>
-                <h3>A very fine pack</h3>
-                <p>Holders aren't "diamond hands." They're fine hands. We sit together in the smoke and call it a community call.</p>
-              </div>
-            </li>
-          </ul>
+          <p>While everyone else refreshes the chart, FINE sits down, pours a coffee, and holds. He is not coping. He is thriving. Probably.</p>
+        </div>
+        <div class="bento">
+          <figure class="tile tile-hero reveal">
+            <img src="assets/img/fine-hero.webp" alt="FINE sitting in a burning living room, saying this is $FINE" width="1000" height="1000" loading="lazy" />
+            <figcaption>This is $FINE</figcaption>
+          </figure>
+          <article class="tile tile-copy reveal">
+            <img src="assets/img/charts.webp" alt="FINE watching red charts on fire" width="1000" height="1000" loading="lazy" />
+            <div>
+              <h3>Unbothered protocol</h3>
+              <p>Volatility is just interior decorating. If the living room is on fire, that's ambiance. $FINE doesn't flinch, he drinks.</p>
+            </div>
+          </article>
+          <figure class="tile tile-cafe reveal">
+            <img src="assets/img/cafe.webp" alt="FINE sipping coffee with half-lidded eyes" width="900" height="900" loading="lazy" />
+            <figcaption>Sip the dip</figcaption>
+          </figure>
+          <article class="tile tile-copy reveal">
+            <img src="assets/img/portrait.webp" alt="FINE the dog in a hat" width="512" height="512" loading="lazy" />
+            <div>
+              <h3>Ethereum native</h3>
+              <p>An ERC-20 on Ethereum mainnet. Just a dog, a fire, and a contract. Trade $FINE on Uniswap.</p>
+            </div>
+          </article>
+          <article class="tile tile-pack reveal">
+            <img src="assets/img/pack.webp" alt="A pack of FINE dogs together" width="1000" height="1000" loading="lazy" />
+            <div>
+              <h3>A very fine pack</h3>
+              <p>Holders aren't "diamond hands." They're fine hands. We sit together in the smoke and call it a community call.</p>
+            </div>
+          </article>
         </div>
       </div>
     </section>
 
-    <section class="stats-band" id="stats">
+    <section class="section stats-section" id="stats">
       <div class="wrap">
-        <div class="stats-head reveal">
+        <div class="section-head row reveal">
           <div>
-            <p class="kicker light">02 / Live market</p>
+            <p class="kicker">Live market</p>
             <h2>The room is on fire.<br />The numbers are live.</h2>
           </div>
           <p class="stats-state" id="stats-state">Live on Launch</p>
@@ -168,56 +166,46 @@
           <div><span>DEX</span><strong>Uniswap</strong></div>
         </div>
         <div class="stats-actions reveal">
-          <a class="btn btn-cream" data-chart href="#stats">Dexscreener chart</a>
-          <a class="btn btn-ghost-light" data-scan href="#stats">Etherscan</a>
+          <a class="btn btn-amber" data-chart href="#stats">Dexscreener chart</a>
+          <a class="btn btn-ghost" data-scan href="#stats">Etherscan</a>
         </div>
       </div>
     </section>
 
     <section class="section" id="buy">
-      <div class="wrap buy-layout">
-        <div class="buy-intro reveal">
-          <p class="kicker">03 / Stay fine</p>
-          <h2>How to buy<br />$FINE</h2>
-          <p>Four steps. Zero panic. Coffee optional, recommended.</p>
+      <div class="wrap">
+        <div class="buy-head reveal">
+          <div>
+            <p class="kicker">How to buy</p>
+            <h2>How to buy $FINE</h2>
+            <p>Four steps. Zero panic. Coffee optional, recommended.</p>
+          </div>
           <img src="assets/img/degen.webp" alt="FINE in sunglasses and a gold chain" width="1000" height="1000" loading="lazy" />
         </div>
-        <div class="buy-steps">
-          <ol class="steps">
-            <li class="reveal">
-              <span class="step-num">01</span>
-              <div>
-                <h3>Get a wallet</h3>
-                <p>Install MetaMask, Rabby or Rainbow and switch to Ethereum mainnet. You already knew this.</p>
-              </div>
-            </li>
-            <li class="reveal">
-              <span class="step-num">02</span>
-              <div>
-                <h3>Grab some ETH</h3>
-                <p>Buy ETH on an exchange and send it to your wallet. Leave a little for gas. The room is expensive.</p>
-              </div>
-            </li>
-            <li class="reveal">
-              <span class="step-num">03</span>
-              <div>
-                <h3>Open Uniswap</h3>
-                <p>Paste the $FINE contract address from this page. Slippage around 1 to 2% is plenty. The fire does the rest.</p>
-              </div>
-            </li>
-            <li class="reveal">
-              <span class="step-num">04</span>
-              <div>
-                <h3>Swap and sip</h3>
-                <p>ETH in, $FINE out. Add the token to your wallet. Then sit down. This is fine.</p>
-              </div>
-            </li>
-          </ol>
-          <div class="buy-cta reveal">
-            <a class="btn btn-flame btn-lg" data-buy href="#buy">Buy on Uniswap</a>
-            <a class="btn btn-line btn-lg" data-scan href="#buy">View on Etherscan</a>
-          </div>
-          <div class="ca-card reveal">
+        <ol class="steps">
+          <li class="reveal">
+            <span class="step-num">01</span>
+            <h3>Get a wallet</h3>
+            <p>Install MetaMask, Rabby or Rainbow and switch to Ethereum mainnet. You already knew this.</p>
+          </li>
+          <li class="reveal">
+            <span class="step-num">02</span>
+            <h3>Grab some ETH</h3>
+            <p>Buy ETH on an exchange and send it to your wallet. Leave a little for gas. The room is expensive.</p>
+          </li>
+          <li class="reveal">
+            <span class="step-num">03</span>
+            <h3>Open Uniswap</h3>
+            <p>Paste the $FINE contract address from this page. Slippage around 1 to 2% is plenty. The fire does the rest.</p>
+          </li>
+          <li class="reveal">
+            <span class="step-num">04</span>
+            <h3>Swap and sip</h3>
+            <p>ETH in, $FINE out. Add the token to your wallet. Then sit down. This is fine.</p>
+          </li>
+        </ol>
+        <div class="buy-bar reveal">
+          <div class="ca-card">
             <span class="ca-label">CA</span>
             <code class="placeholder" data-ca-mirror>Contract Address Coming Soon</code>
             <button class="copy" type="button" aria-label="Copy contract address">
@@ -226,22 +214,26 @@
               <span>Copy</span>
             </button>
           </div>
+          <div class="buy-cta">
+            <a class="btn btn-amber" data-buy href="#buy">Buy on Uniswap</a>
+            <a class="btn btn-ghost" data-scan href="#buy">View on Etherscan</a>
+          </div>
         </div>
       </div>
     </section>
 
-    <section class="section gallery-section" id="gallery">
+    <section class="section" id="gallery">
       <div class="wrap">
         <div class="section-head reveal">
-          <p class="kicker">04 / Scenes from the fire</p>
-          <h2>FINE gallery</h2>
+          <p class="kicker">Gallery</p>
+          <h2>Scenes from the fire</h2>
           <p>The room is on fire. The dog is fine. Tap any scene to zoom in.</p>
         </div>
         <div class="gallery">
           <button class="gallery-item wide reveal" type="button"><img src="assets/img/fine-hero.webp" alt="FINE in a burning living room saying this is $FINE" loading="lazy" /><span class="caption">This is $FINE.</span></button>
           <button class="gallery-item reveal" type="button"><img src="assets/img/cafe.webp" alt="FINE sipping coffee with half-lidded eyes" loading="lazy" /><span class="caption">Sip the dip</span></button>
           <button class="gallery-item reveal" type="button"><img src="assets/img/charts.webp" alt="FINE watching red charts on fire" loading="lazy" /><span class="caption">Red candles</span></button>
-          <button class="gallery-item tall reveal" type="button"><img src="assets/img/punch.webp" alt="FINE throwing a boxing punch through the blaze" loading="lazy" /><span class="caption">Still punching</span></button>
+          <button class="gallery-item reveal" type="button"><img src="assets/img/punch.webp" alt="FINE throwing a boxing punch through the blaze" loading="lazy" /><span class="caption">Still punching</span></button>
           <button class="gallery-item reveal" type="button"><img src="assets/img/candle.webp" alt="FINE lying on a giant red candle in the ocean" loading="lazy" /><span class="caption">Riding the red</span></button>
           <button class="gallery-item wide reveal" type="button"><img src="assets/img/scene-room.webp" alt="FINE sitting in a burning room, this is fine" loading="lazy" /><span class="caption">Nothing to see here.</span></button>
           <button class="gallery-item reveal" type="button"><img src="assets/img/falling.webp" alt="FINE falling calmly through the sky" loading="lazy" /><span class="caption">Free fall</span></button>
@@ -261,22 +253,24 @@
     </section>
 
     <section class="join">
-      <div class="wrap join-grid">
-        <img src="assets/img/arms.webp" alt="FINE with arms open in front of fire" width="1200" height="674" loading="lazy" />
-        <div class="reveal">
-          <p class="kicker">05 / Community</p>
-          <h2>Come sit in the fire.</h2>
-          <p>Memes, raids, and extremely reasonable takes while everything burns. If you're panicking, you're in the wrong room.</p>
-          <div class="socials">
-            <a class="btn btn-ink" data-social="x" hidden target="_blank" rel="noopener">
-              <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
-              Follow on X
-            </a>
-            <a class="btn btn-line" data-social="telegram" hidden target="_blank" rel="noopener">
-              <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M21.94 4.3 18.9 19.1c-.23 1.02-.84 1.27-1.7.79l-4.7-3.46-2.27 2.18c-.25.25-.46.46-.94.46l.34-4.78 8.7-7.86c.38-.34-.08-.53-.59-.19L6.99 12.9l-4.63-1.45c-1.01-.31-1.03-1.01.21-1.49l18.1-6.98c.84-.31 1.57.19 1.27 1.32z"/></svg>
-              Join Telegram
-            </a>
-            <a class="btn btn-flame" data-buy href="#buy">Buy $FINE</a>
+      <div class="wrap">
+        <div class="join-card reveal">
+          <img src="assets/img/arms.webp" alt="FINE with arms open in front of fire" width="1200" height="674" loading="lazy" />
+          <div>
+            <p class="kicker">Community</p>
+            <h2>Come sit in the fire.</h2>
+            <p>Memes, raids, and extremely reasonable takes while everything burns. If you're panicking, you're in the wrong room.</p>
+            <div class="socials">
+              <a class="btn btn-light" data-social="x" hidden target="_blank" rel="noopener">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+                Follow on X
+              </a>
+              <a class="btn btn-ghost" data-social="telegram" hidden target="_blank" rel="noopener">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M21.94 4.3 18.9 19.1c-.23 1.02-.84 1.27-1.7.79l-4.7-3.46-2.27 2.18c-.25.25-.46.46-.94.46l.34-4.78 8.7-7.86c.38-.34-.08-.53-.59-.19L6.99 12.9l-4.63-1.45c-1.01-.31-1.03-1.01.21-1.49l18.1-6.98c.84-.31 1.57.19 1.27 1.32z"/></svg>
+                Join Telegram
+              </a>
+              <a class="btn btn-amber" data-buy href="#buy">Buy $FINE</a>
+            </div>
           </div>
         </div>
       </div>
@@ -286,7 +280,7 @@
   <footer class="footer">
     <div class="wrap footer-in">
       <div class="brand">
-        <img src="assets/img/mascot.webp" alt="" width="36" height="36" />
+        <img src="assets/img/mascot.webp" alt="" width="32" height="32" />
         <span>THIS IS FINE</span>
       </div>
       <p>$FINE is a meme coin on Ethereum with no intrinsic value. Don't buy what you can't set on fire.</p>
