@@ -5,7 +5,7 @@
 // ============================================================
 const CONFIG = {
   CONTRACT_ADDRESS: "0xd19BBdb9b99Ef1f85cF343772AA4156d3C7B7A97",
-  X_URL: "https://x.com/fineonethX",
+  X_URL: "https://x.com/fine_oneth",
   TELEGRAM_URL: ""
 };
 
